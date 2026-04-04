@@ -14,7 +14,7 @@ export default function Dashboard() {
         textAlign={"left"}
         mb={2}
       >
-        <Header title="DASHBOARD" info="Welcome to your dashboard" />
+        <Header title="DASHBOARD" info="Welcome to Home" />
         <Button
           sx={{
             padding: "6px 8px",
